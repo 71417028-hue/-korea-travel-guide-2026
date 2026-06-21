@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>2026 韓國自由行全攻略｜首爾、釜山、濟州島熱門景點與行前指南</title>
+    <meta name="description" content="最完整的韓國旅遊懶人包！提供首爾聖水洞、釜山海邊膠囊列車、濟州島秘境攻略，以及 K-ETA、WOWPASS 等必備行前交通指南，帶你輕鬆玩遍韓國。">
+    <meta name="keywords" content="韓國觀光, 韓國自由行, 首爾景點, 釜山旅遊, 濟州島攻略, 韓國必吃美食, 韓國交通, 聖水洞, 膠囊列車">
+    <style>
+        :root { --kr-blue: #0A59A1; --kr-pink: #F4A7B9; --bg-dark: #1b2431; --text-main: #333333; }
+        * { box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans TC", sans-serif; margin: 0; padding: 0; background: #ffffff; color: var(--text-main); overflow-x: hidden; }
+        header#nav { position: fixed; top: 0; left: 0; width: 100%; background: rgba(255,255,255,0.95); backdrop-filter: blur(5px); box-shadow: 0 1px 5px rgba(0,0,0,0.05); z-index: 10000; }
+        .nav-box { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 15px 20px; }
+        .nav-box .logo { font-size: 20px; font-weight: 800; color: var(--kr-blue); text-decoration: none; }
+        .nav-links a { margin-left: 20px; text-decoration: none; color: #555; font-size: 14px; font-weight: 600; }
+        .nav-links a:hover { color: var(--kr-pink); }
+        .banner { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #e0f2fe 0%, #ffe4e6 100%); padding: 100px 20px 60px 20px; text-align: center; position: relative; }
+        .banner-content { max-width: 800px; margin: 0 auto; }
+        .banner h1 { font-size: 48px; font-weight: 900; color: #111; margin-bottom: 20px; letter-spacing: -1px; }
+        .banner p { font-size: 20px; color: #444; margin-bottom: 40px; font-weight: 300; line-height: 1.8; }
+        .btn-main { display: inline-block; background: var(--kr-blue); color: #fff; padding: 15px 40px; border-radius: 30px; font-weight: 700; text-decoration: none; letter-spacing: 1px; box-shadow: 0 4px 15px rgba(10,89,161,0.2); transition: 0.3s; }
+        .btn-main:hover { background: #07437a; transform: translateY(-2px); }
+        .spotlight { display: flex; min-height: 50vh; align-items: stretch; background: #fff; border-bottom: 1px solid #f0f0f0; }
+        .spotlight:nth-child(even) { flex-direction: row-reverse; background: #fdfdfd; }
+        .spotlight .image { flex: 1; min-height: 350px; background-size: cover; background-position: center; position: relative; }
+        .spotlight .content { flex: 1; padding: 80px 60px; display: flex; flex-direction: column; justify-content: center; }
+        .spotlight h2 { font-size: 32px; color: #111; margin-top: 0; margin-bottom: 15px; }
+        .spotlight p { font-size: 16px; color: #666; line-height: 1.8; margin-bottom: 0; }
+        .section-padding { padding: 100px 20px; text-align: center; }
+        .section-title { font-size: 36px; font-weight: 800; margin-bottom: 50px; position: relative; }
+        .section-title::after { content: ''; display: block; width: 40px; height: 4px; background: var(--kr-pink); margin: 15px auto 0 auto; }
+        .tips-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; max-width: 1200px; margin: 0 auto; text-align: left; }
+        .tips-box { background: #fff; border: 1px solid #eaeaea; padding: 40px; border-radius: 8px; transition: 0.3s; }
+        .tips-box:hover { box-shadow: 0 10px 30px rgba(0,0,0,0.05); transform: translateY(-5px); }
+        .tips-box h3 { font-size: 20px; color: var(--kr-blue); margin-top: 0; margin-bottom: 15px; }
+        .bg-gray { background: #f8fafc; }
+        .form-card { max-width: 600px; margin: 0 auto; background: #fff; padding: 45px; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.03); text-align: left; }
+        .form-group { margin-bottom: 25px; }
+        .form-group label { display: block; font-size: 14px; font-weight: 700; margin-bottom: 10px; color: #333; }
+        .form-group input { width: 100%; padding: 14px; border: 1px solid #ddd; border-radius: 6px; font-size: 16px; transition: 0.3s; }
+        .form-group input:focus { border-color: var(--kr-blue); outline: none; }
+        .btn-submit { width: 100%; background: #111; color: #fff; border: none; padding: 15px; border-radius: 6px; font-size: 16px; font-weight: 700; cursor: pointer; transition: 0.3s; }
+        .btn-submit:hover { background: var(--kr-blue); }
+        footer { background: var(--bg-dark); color: rgba(255,255,255,0.5); padding: 50px 20px; text-align: center; font-size: 14px; }
+        footer p { margin: 0; }
+        footer a { color: rgba(255,255,255,0.7); text-decoration: none; }
+        @media screen and (max-width: 980px) { .spotlight { flex-direction: column !important; } .spotlight .content { padding: 40px 25px; } .banner h1 { font-size: 32px; } .banner p { font-size: 16px; } }
+    </style>
+</head>
+<body>
+    <header id="nav">
+        <div class="nav-box">
+            <a href="#" class="logo">🇰🇷 韓國觀光指南</a>
+            <nav class="nav-links"><a href="#spots">熱門城市</a><a href="#tips">行前準備</a><a href="#subscribe">訂閱攻略</a></nav>
+        </div>
+    </header>
+    <section class="banner">
+        <div class="banner-content">
+            <h1>探索韓國的無限魅力</h1>
+            <p>2026 韓國自由行全攻略：從首爾流行前線到釜山蔚藍海景，為您搜羅最新、最熱門的私房景點與行前必看指南，帶你輕鬆玩遍韓國！</p>
+            <a href="#spots" class="btn-main">開始探索景點</a>
+        </div>
+    </section>
+    <section id="spots">
+        <article class="spotlight">
+            <div class="image" style="background-image: url('https://unsplash.com');"></div>
+            <div class="content">
+                <h2>首爾：潮流與歷史交織</h2>
+                <p>走訪最受年輕人喜愛的聖水洞網美咖啡廳與設計師品牌店，漫步在弘大商圈感受街頭表演熱情；同時穿上傳統韓服走進景福宮，穿梭於現代時尚與百年古蹟之間，體驗首爾獨有的百變魅力。</p>
+            </div>
+        </article>
+        <article class="spotlight">
+            <div class="image" style="background-image: url('https://unsplash.com');"></div>
+            <div class="content">
+                <h2>釜山：浪漫海濱風情</h2>
+                <p>搭乘繽紛可愛的海雲台藍線公園膠囊列車，在軌道上俯瞰絕美蔚藍太平洋。走入色彩斑斕的甘川洞文化村拍下極具文藝感的身影，入夜後更不能錯過廣安里海灘，一邊品嚐道地的韓式炸雞配啤酒，一邊欣賞宏偉的廣安大橋燈光秀。</p>
+            </div>
+        </article>
+        <article class="spotlight">
+            <div class="image" style="background-image: url('https://unsplash.com');"></div>
+            <div class="content">
+                <h2>濟州島：自然療癒秘境</h2>
+                <p>遠離都市喧囂，來到韓國人的度假天堂。挑戰南韓最高峰漢拏山的四季壯麗風光，探訪涉地可支的火山奇岩與清澈海景。在這裡放慢腳步，享受純淨自然帶來的身心靈療癒之旅。</p>
+            </div>
+        </article>
+    </section>
+    <section id="tips" class="section-padding">
+        <h2 class="section-title">自由行行前必看</h2>
+        <div class="tips-grid">
+            <div class="tips-box">
+                <h3>📌 入境與消費：WOWPASS 卡</h3>
+                <p>出發前請務必確認最新入境簽證規範。強烈推薦抵達韓國後申辦一張 <b>WOWPASS</b> 多功能卡，集結了換匯、現金儲值、地鐵交通卡功能，在全韓消費一卡搞定，超级方便！</p>
+            </div>
+            <div class="tips-box">
+                <h3>🗺️ 導航地圖不迷路推薦</h3>
+                <p>在韓國境內使用 Google Maps 常常會遇到資料不夠更新的情況。請一定要提前下載 <b>Naver Map</b> 或 <b>Kakao Maps</b> App，並將介面切換至中文，不論是找餐廳還是搭公車都極度精準。</p>
+            </div>
+            <div class="tips-box">
+                <h3>🚇 機場到市區交通攻略</h3>
+                <p>從仁川國際機場前往首爾市區，最推薦搭乘 <b>AREX 機場快線</b> 直達列車。中途完全不停靠，只需 43 分鐘即可舒適、準時地抵達首爾車站，是自由行旅客的首選。</p>
+            </div>
+        </div>
+    </section>
+    <section id="subscribe" class="section-padding bg-gray">
+        <h2 class="section-title">獲取最新韓國旅遊情報</h2>
+        <div class="form-card">
+            <form action="#" method="POST" onsubmit="alert('感謝您的訂閱！我們將定期發送最新韓國觀光攻略至您的信箱。'); return false;">
+                <div class="form-group">
+                    <label for="name">您的姓名 / 暱稱</label>
+                    <input type="text" id="name" required placeholder="例如：旅人小明">
+                </div>
+                <div class="form-group">
+                    <label for="email">電子信箱 Address</label>
+                    <input type="email" id="email" required placeholder="example@email.com">
+                </div>
+                <button type="submit" class="btn-submit">免費索取 2026 最新韓國旅遊電子報</button>
+            </form>
+        </div>
+    </section>
+    <footer>
+        <p>© 2026 韓國觀光指南. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
